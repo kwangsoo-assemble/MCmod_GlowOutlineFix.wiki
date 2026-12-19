@@ -1,0 +1,3 @@
+- [Home](Home)
+- [How it works](How-it-works)
+- [Building](Building)
